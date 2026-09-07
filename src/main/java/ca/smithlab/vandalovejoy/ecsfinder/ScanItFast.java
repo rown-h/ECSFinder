@@ -631,6 +631,8 @@ public class ScanItFast implements Runnable {
         commandList.add("-j");
         commandList.add("-t");
         commandList.add("--sci");
+        commandList.add("--read_seeds=123");
+        commandList.add("--print_seeds");
         commandList.add(name);
 
         long timeoutMs = 300_000;  // 5 minutes
